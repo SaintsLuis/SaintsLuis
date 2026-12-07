@@ -6,7 +6,6 @@
 
 <a href="https://santosvluis.vercel.app"><img src="https://img.shields.io/badge/Portfolio-santosvluis.vercel.app-c8f031?style=for-the-badge&logo=vercel&logoColor=c8f031&labelColor=151613" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/santosvluis/"><img src="https://img.shields.io/badge/LinkedIn-santosvluis-c8f031?style=for-the-badge&logo=linkedin&logoColor=c8f031&labelColor=151613" alt="LinkedIn"/></a>
-<a href="mailto:santosvluism@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-c8f031?style=for-the-badge&logo=gmail&logoColor=c8f031&labelColor=151613" alt="Email"/></a>
 
 
 
@@ -41,6 +40,43 @@ const luis = {
 <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,docker,aws,vercel,tailwind,astro,git&perline=9" alt="Data and tooling"/>
 
 </div>
+
+---
+
+## 🌱 Open source
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [spec-drift](https://github.com/SaintsLuis/spec-drift)
+
+Your spec says one thing, your code does another. `spec-drift` checks every pull request and flags rules that changed without their code (and code that changed without its rule). Works with OpenSpec, Spec Kit and plain markdown. CLI, GitHub Action and MCP server for coding agents.
+
+[![npm](https://img.shields.io/npm/v/@saintsluis/spec-drift?color=c8f031&labelColor=151613&style=flat-square)](https://www.npmjs.com/package/@saintsluis/spec-drift)
+[![stars](https://img.shields.io/github/stars/SaintsLuis/spec-drift?color=c8f031&labelColor=151613&style=flat-square)](https://github.com/SaintsLuis/spec-drift)
+
+```bash
+npx @saintsluis/spec-drift --base main
+```
+
+</td>
+<td width="50%" valign="top">
+
+### [dgii-ecf-sim](https://github.com/SaintsLuis/dgii-ecf-sim)
+
+Local simulator of the Dominican Republic's e-invoicing services (DGII e-CF). Test your integration without a certificate or internet: real XSD and XML signature checks, ITBIS totals, credit notes and forced scenarios (rejected, timeout, expired token).
+
+[![npm](https://img.shields.io/npm/v/@saintsluis/dgii-ecf-sim?color=c8f031&labelColor=151613&style=flat-square)](https://www.npmjs.com/package/@saintsluis/dgii-ecf-sim)
+[![stars](https://img.shields.io/github/stars/SaintsLuis/dgii-ecf-sim?color=c8f031&labelColor=151613&style=flat-square)](https://github.com/SaintsLuis/dgii-ecf-sim)
+
+```bash
+docker run -p 4100:4100 ghcr.io/saintsluis/dgii-ecf-sim
+```
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -123,8 +159,6 @@ flowchart LR
 
 ---
 
----
-
 ## 📊 GitHub stats
 
 <!--START_STATS-->
@@ -148,7 +182,7 @@ flowchart LR
 ### 📫 Let's talk
 
 I'm open to full-stack opportunities.
-Reach me on [LinkedIn](https://www.linkedin.com/in/santosvluis/) or at [santosvluism@gmail.com](mailto:santosvluism@gmail.com).
+Reach me on [LinkedIn](https://www.linkedin.com/in/santosvluis/) or through my [portfolio](https://santosvluis.vercel.app).
 
 <img src="https://raw.githubusercontent.com/SaintsLuis/SaintsLuis/main/assets/footer.svg" width="100%" alt="Let's build something together"/>
 
